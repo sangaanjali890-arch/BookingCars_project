@@ -1,0 +1,118 @@
+:root {
+  --maroon: #6b1423;
+  --gold: #d4a73c;
+  --cream: #fff8ec;
+  --ink: #2a1a1a;
+  --wa: #1fa855;
+}
+
+* { box-sizing: border-box; margin: 0; padding: 0; }
+html { scroll-behavior: smooth; }
+
+body {
+  font-family: Georgia, serif;
+  background: var(--cream);
+  color: var(--ink);
+  padding-bottom: 80px;
+}
+
+/* Navbar */
+nav {
+  position: sticky; top: 0; z-index: 5;
+  background: var(--maroon);
+  display: flex; justify-content: space-between; align-items: center;
+  padding: 12px 20px;
+}
+nav b { color: var(--gold); font-size: 1.2rem; }
+nav a {
+  color: #fff; text-decoration: none; margin-left: 14px;
+  font-family: system-ui, sans-serif; font-size: .9rem;
+}
+
+/* Hero */
+.hero {
+  background: linear-gradient(rgba(107,20,35,.88), rgba(107,20,35,.88));
+  color: #fff; text-align: center; padding: 70px 20px;
+}
+.hero h1 { font-size: 2.1rem; color: var(--gold); }
+.hero p {
+  margin: 12px auto 22px; max-width: 460px;
+  font-family: system-ui, sans-serif; opacity: .9;
+}
+.cta {
+  display: inline-block; background: var(--gold); color: var(--maroon);
+  padding: 13px 26px; border-radius: 30px; font-weight: 700;
+  text-decoration: none; font-family: system-ui, sans-serif;
+}
+
+/* Sections */
+section { max-width: 900px; margin: auto; padding: 40px 16px; }
+h2 { color: var(--maroon); text-align: center; margin-bottom: 20px; }
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(190px, 1fr));
+  gap: 14px;
+}
+.card {
+  background: #fff; border: 1px solid #ecd9b0;
+  border-radius: 14px; padding: 18px; text-align: center;
+}
+.card .ico { font-size: 2.2rem; }
+.card h3 { margin: 8px 0 4px; color: var(--maroon); font-size: 1.05rem; }
+.card p { font-family: system-ui, sans-serif; font-size: .88rem; opacity: .8; }
+
+/* Car selection cards */
+.car { cursor: pointer; font: inherit; color: inherit; }
+.car.active { border: 2px solid var(--gold); background: #fff6dc; }
+
+/* Form */
+form {
+  background: #fff; border-radius: 16px; padding: 22px;
+  max-width: 520px; margin: auto;
+  box-shadow: 0 8px 24px rgba(107,20,35,.15);
+  font-family: system-ui, sans-serif;
+}
+label { display: block; font-weight: 600; margin: 14px 0 6px; }
+input, select {
+  width: 100%; padding: 12px; font-size: 1rem;
+  border: 1.5px solid #d9cdb8; border-radius: 10px;
+}
+input:focus, select:focus { outline: 3px solid var(--gold); }
+
+.row { display: flex; gap: 10px; }
+.row > div { flex: 1; }
+
+.check { display: flex; align-items: center; gap: 8px; margin-top: 14px; }
+.check input { width: auto; }
+
+.fare {
+  margin-top: 16px; padding: 14px; text-align: center;
+  background: var(--maroon); color: #fff; border-radius: 12px;
+}
+.fare strong { display: block; font-size: 1.5rem; color: var(--gold); }
+
+.btn {
+  width: 100%; margin-top: 16px; padding: 14px; border: 0;
+  border-radius: 12px; background: var(--wa); color: #fff;
+  font-size: 1.05rem; font-weight: 700; cursor: pointer;
+}
+.btn:hover { filter: brightness(1.08); }
+
+.error { color: #c0392b; min-height: 1.2em; margin-top: 8px; font-size: .9rem; }
+
+/* Floating WhatsApp "Hii" button */
+.hii {
+  position: fixed; right: 16px; bottom: 16px;
+  background: var(--wa); color: #fff; text-decoration: none;
+  padding: 14px 20px; border-radius: 40px; font-weight: 700;
+  font-family: system-ui, sans-serif;
+  box-shadow: 0 6px 18px rgba(0,0,0,.3);
+}
+
+/* Footer */
+footer {
+  text-align: center; padding: 20px;
+  background: var(--maroon); color: #fff;
+  font-family: system-ui, sans-serif; font-size: .9rem;
+}

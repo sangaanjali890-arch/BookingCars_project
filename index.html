@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shubh Cars - Wedding & Event Car Booking</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <b>Shubh Cars</b>
+  <div><a href="#services">Services</a><a href="#fleet">Cars</a><a href="#book">Book</a></div>
+</nav>
+
+<div class="hero">
+  <h1>Aapke Khaas Din ki Khaas Entry</h1>
+  <p>Wedding, reception, birthday, corporate event ya kisi bhi function ke liye decorated car book karein.</p>
+  <a class="cta" href="#book">Abhi Book Karein</a>
+</div>
+
+<section id="services">
+  <h2>Hamari Services</h2>
+  <div class="grid">
+    <div class="card"><div class="ico">💍</div><h3>Wedding Car</h3><p>Baraat aur vidai ke liye</p></div>
+    <div class="card"><div class="ico">👰</div><h3>Bride/Groom Entry</h3><p>Shaandaar entry ke liye decorated car</p></div>
+    <div class="card"><div class="ico">🎂</div><h3>Birthday & Party</h3><p>Chhote aur bade programs</p></div>
+    <div class="card"><div class="ico">🏢</div><h3>Corporate Event</h3><p>Guests aur VIP pickup-drop</p></div>
+  </div>
+</section>
+
+<section id="fleet">
+  <h2>Apni Car Chuno</h2>
+  <div class="grid" id="cars">
+    <!-- Photo lagane ke liye emoji ki jagah <img src="images/car1.jpg" alt="Sedan"> use karein -->
+    <button type="button" class="card car active" data-name="Decorated Sedan" data-rate="800">
+      <img src="ImageCars/sedan.jpg" alt="Decorated Sedan" style="width:100%;height:120px;object-fit:cover;border-radius:10px"><h3>Decorated Sedan</h3><p>Rs 800/ghanta · 4 seater</p>
+    </button>
+    <button type="button" class="card car" data-name="Luxury SUV" data-rate="1500">
+      <img src="ImageCars/suv.jpg" alt="Luxury SUV" style="width:100%;height:120px;object-fit:cover;border-radius:10px"><h3>Luxury SUV</h3><p>Rs 1500/ghanta · 6-7 seater</p>
+    </button>
+    <button type="button" class="card car" data-name="Premium Luxury Car" data-rate="2500">
+      <img src="ImageCars/luxury.jpg" alt="Premium Luxury" style="width:100%;height:120px;object-fit:cover;border-radius:10px"></src><h3>Premium Luxury</h3><p>Rs 2500/ghanta · 4 seater</p>
+    </button>
+    <button type="button" class="card car" data-name="Vintage Car" data-rate="3000">
+      <img src="ImageCars/vintage.jpg" alt="Vintage Car" style="width:100%;height:120px;object-fit:cover;border-radius:10px"><h3>Vintage Car</h3><p>Rs 3000/ghanta · 4 seater</p>
+    </button>
+  </div>
+</section>
+
+<section id="book">
+  <h2>Booking Form</h2>
+  <form id="bookingForm">
+    <label for="name">Aapka naam</label>
+    <input id="name" placeholder="Naam">
+
+    <label for="phone">Mobile number</label>
+    <input id="phone" type="tel" placeholder="10 digit number">
+
+    <label for="event">Event type</label>
+    <select id="event">
+      <option>Wedding / Baraat</option>
+      <option>Bride/Groom Entry</option>
+      <option>Reception</option>
+      <option>Birthday / Party</option>
+      <option>Corporate Event</option>
+      <option>Other Function</option>
+    </select>
+
+    <label for="venue">Pickup location</label>
+    <input id="venue" placeholder="Kahan se car leni hai?">
+
+    <label for="dest">Venue / Drop location</label>
+    <input id="dest" placeholder="Function kahan hai?">
+
+    <div class="row">
+      <div><label for="date">Date</label><input id="date" type="date"></div>
+      <div><label for="time">Time</label><input id="time" type="time"></div>
+    </div>
+
+    <div class="row">
+      <div><label for="hours">Kitne ghante</label><input id="hours" type="number" min="3" value="4"></div>
+      <div><label for="guests">Guests</label><input id="guests" type="number" min="1" placeholder="Approx"></div>
+    </div>
+
+    <label class="check"><input type="checkbox" id="deco"> Phoolon se decoration (+ Rs 2000)</label>
+
+    <div class="fare">Estimated cost<strong id="fareText">Rs 0</strong><small>Minimum 3 ghante</small></div>
+    <div class="error" id="error"></div>
+    <button class="btn" type="submit">WhatsApp par booking bhejein</button>
+  </form>
+</section>
+
+<footer>Shubh Cars · Wedding & Event Car Booking · Booking ke liye WhatsApp karein</footer>
+
+<a class="hii" id="hiiBtn" target="_blank" rel="noopener">💬 WhatsApp par Hii bolo</a>
+
+<script src="script.js"></script>
+</body>
+</html>
